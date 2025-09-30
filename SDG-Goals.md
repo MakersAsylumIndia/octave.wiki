@@ -1,0 +1,3 @@
+**# What SDG Goal does our project address?**
+
+This project aligns most closely with SDG 10: Reduced Inequalities. By converting music into tactile vibrations, it opens up new ways for people with hearing impairments to experience and enjoy music, an area where they are often excluded. Making music accessible through haptics fosters inclusivity, supports equal participation in cultural experiences, and helps bridge the gap between differently abled and hearing individuals.
