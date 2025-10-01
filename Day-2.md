@@ -1,7 +1,21 @@
-Test Page reflections
+Objectives:
 
-On the second day, our focus shifted to getting familiar with the tools and techniques we would need for building the prototype. We started with an introduction to power tools, where we learned how to safely operate the bandsaw, sanding machine, and drill. This session gave us practical experience in shaping and preparing materials that could later form the casing or structural parts of our device.
+* Gain familiarity with workshop power tools.
+* Learn rapid prototyping techniques
+* Understand the processes of 3D printing and laser cutting
 
-In addition to power tools, we were introduced to the fundamentals of rapid prototyping including #D printing and laser cutting. We discussed the advantages and limitations of each technique — for example, the flexibility of 3D printing for complex geometries versus the speed and precision of laser cutting for flat designs.
+What we did:
 
-By the end of the day, we had a much clearer understanding of how we could translate our design sketches into physical components using these tools, which will help us construct the wearable’s casing and ensure it is both functional and comfortable for users.
+* Learned to safely operate the bandsaw, sanding machine, and drill for shaping materials.
+* Practiced basic rapid prototyping methods: 3D printing and laser cutting.
+* Compared the strengths and limitations of each method (Eg: 3D printing for complex geometries vs. laser cutting for flat designs).
+
+Notes:
+
+* Power tools will allow precise shaping of casing materials.
+* Rapid prototyping opens up options for custom enclosures and wearable designs.
+* These methods will help ensure the final device is comfortable and functional.
+
+Next Steps:
+
+* Use the knowledge we gained in the rapid prototyping workshop to get started on our first prototype's circuit diagram
