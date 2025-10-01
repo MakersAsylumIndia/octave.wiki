@@ -1,3 +1,3 @@
 Observations
 
-On the first day, we unpacked all the components we ordered for the project. This included the microcontroller, vibration motors, drivers, batteries, and other basic prototyping materials. Once everything was laid out, we did an inventory check to ensure no parts were missing or damaged.
+On the first day, we unpacked all the components we ordered for the project. This included the microcontroller, vibration motors, drivers, batteries, and other basic prototyping materials. Once everything was laid out, we did an inventory check to ensure no parts were missing or damaged. Alongside planning, we also began developing basic hands-on skills, and were introduced to woodworking tools, including the saw and chisel, which allowed us to shape simple material pieces that could later be used for our project. This combination of planning and skill-building provided a solid foundation for the development of our first prototype in the following days.
