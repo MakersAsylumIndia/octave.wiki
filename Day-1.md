@@ -1,3 +1,24 @@
-Observations
+Objectives:
 
-On the first day, we unpacked all the components we ordered for the project. This included the microcontroller, vibration motors, drivers, batteries, and other basic prototyping materials. Once everything was laid out, we did an inventory check to ensure no parts were missing or damaged. Alongside planning, we also began developing basic hands-on skills, and were introduced to woodworking tools, including the saw and chisel, which allowed us to shape simple material pieces that could later be used for our project. This combination of planning and skill-building provided a solid foundation for the development of our first prototype in the following days.
+* Unpack and organize all ordered components.
+* Begin planning the prototype structure and electronics layout.
+* Develop basic hands-on skills for construction.
+
+What we did:
+
+* Unpacked microcontrollers, vibration motors, drivers, batteries, and other prototyping materials.
+* Performed an inventory check to confirm all parts were available and undamaged.
+* Discussed whether the prototype should be wrist-based or neck-based, and outlined a rough block diagram for connections.
+* Practiced soldering to prepare for assembling circuits.
+* Learned to use woodworking tools such as the saw and chisel for shaping material pieces.
+
+Notes:
+
+* Soldering will be essential for connecting components securely.
+* Woodworking skills may be useful for early casings or support structures.
+* Planning and skills practice together gave us a balanced start.
+
+Next Steps:
+
+* Begin assembling a simple prototype with one motor and the microcontroller.
+* Test basic vibration control before expanding to multiple motors.
