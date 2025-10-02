@@ -13,12 +13,12 @@ What we did:
 
 Notes:
 
-The EN pin on the motor driver was a key discovery, as enabling it was necessary for proper operation.
-The breadboard is useful for quick testing, but soldering provides stability for longer trials.
-Updating the circuit diagram will help reduce confusion as the system becomes more complex.
+* The EN pin on the motor driver was a key discovery, as enabling it was necessary for proper operation.
+* The breadboard is useful for quick testing, but soldering provides stability for longer trials.
+* Updating the circuit diagram will help reduce confusion as the system becomes more complex.
 
 Next Steps:
 
-Test Prototype 1 by powering it and verifying each component’s functionality.
-Continue improving Prototype 2 for stability and reliability.
-Prepare vibration patterns for user testing once the circuit is stable.
+* Test Prototype 1 by powering it and verifying each component’s functionality.
+* Continue improving Prototype 2 for stability and reliability.
+* Prepare vibration patterns for user testing once the circuit is stable.
