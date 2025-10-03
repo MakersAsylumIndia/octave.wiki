@@ -7,4 +7,5 @@ Prototype 2 - 2nd October 2025
 ![alt](https://media.discordapp.net/attachments/978667376528728084/1423198592071503912/IMG20251002121229.jpg?ex=68df707a&is=68de1efa&hm=096579a8fabc84c99760a44f551c2670cb0fe478992c2c3b4c45beb02e77d22f&=&format=webp&width=421&height=561)
 
 OLED Screen - 3rd October 2025
+
 <img width="191" height="293" alt="image" src="https://github.com/user-attachments/assets/a47e1e8c-cdea-4854-8f7d-f810701978f6" />
