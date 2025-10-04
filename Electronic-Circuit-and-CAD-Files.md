@@ -8,3 +8,7 @@ Circuit Diagram - Reorganized to be more understandable
 CAD Model for Casing v1
 
 <img width="676" height="460" alt="CAD V1" src="https://github.com/user-attachments/assets/02f83180-1ac9-4bd0-80b0-771d12efd808" />
+
+CAD Model for Casing v3
+
+<img width="600" height="444" alt="image" src="https://github.com/user-attachments/assets/70799ae6-4c2e-4a2d-8c3c-b220ec1501fc" />
