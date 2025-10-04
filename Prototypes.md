@@ -9,3 +9,12 @@ Prototype 2 - 2nd October 2025
 OLED Screen - 3rd October 2025
 
 <img width="191" height="293" alt="image" src="https://github.com/user-attachments/assets/a47e1e8c-cdea-4854-8f7d-f810701978f6" />
+
+First completely working prototype - 3rd October
+
+https://github.com/user-attachments/assets/0ef8edbd-2392-4389-b194-38b73a0f0e91
+
+Progress on PCB - 4th October
+![IMG_5686](https://github.com/user-attachments/assets/3d6a22f2-ab05-4ebe-aa71-d4edb77f98f9)
+
+
